@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "Dell Latitude 5410 (Refurbished)",
+    "category": "laptop",
+    "specs": "Intel Core i5 10th Gen | 8GB RAM | 256GB NVMe SSD | 14\" HD | Windows 11 | SEB Ready",
+    "price": "₹22,500"
+  },
+  {
+    "id": 2,
+    "name": "Lenovo ThinkPad T14 (Refurbished)",
+    "category": "laptop",
+    "specs": "Intel Core i5 10th Gen | 16GB RAM | 512GB NVMe SSD | 14\" FHD | Windows 11 Pro",
+    "price": "₹26,000"
+  },
+  {
+    "id": 3,
+    "name": "HP EliteBook 840 G7 (Refurbished)",
+    "category": "laptop",
+    "specs": "Intel Core i5 10th Gen | 8GB RAM | 256GB SSD | Ultra-Slim | Backlit Keyboard",
+    "price": "₹24,000"
+  },
+  {
+    "id": 4,
+    "name": "Dell OptiPlex Desktop CPU",
+    "category": "desktop",
+    "specs": "Intel Core i5 8th Gen | 8GB RAM | 256GB SSD + 500GB HDD | Ideal for Office & Billing",
+    "price": "₹14,500"
+  },
+  {
+    "id": 5,
+    "name": "ADATA SU650 240GB SATA SSD",
+    "category": "part",
+    "specs": "3D NAND SATA 2.5\" Internal SSD | Fast Boot Upgrade for Old Laptops & PCs",
+    "price": "₹1,650"
+  },
+  {
+    "id": 6,
+    "name": "8GB DDR4 Laptop RAM (3200MHz)",
+    "category": "part",
+    "specs": "SO-DIMM Memory Module | Tested Upgrade for Smooth Multitasking",
+    "price": "₹1,500"
+  }
+]
