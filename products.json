@@ -111,4 +111,34 @@
     "warranty": "Manufacturer Warranty",
     "description": "Upgrade your older laptop or desktop from a slow hard drive to fast SSD boot and application load speeds.",
     "images": [
-      "
+      "https://placehold.co/800x550/111111/FFFFFF?text=ADATA+SU650+240GB+SSD",
+      "https://placehold.co/800x550/222222/FFFFFF?text=ADATA+SU650+-+Back"
+    ],
+    "details": {
+      "Capacity": "240GB",
+      "Form Factor": "2.5-inch SATA III (6Gb/s)",
+      "Read Speed": "Up to 520 MB/s",
+      "Compatibility": "Laptops & Desktops"
+    }
+  },
+  {
+    "id": "8gb-ddr4-laptop-ram",
+    "latest": false,
+    "name": "8GB DDR4 Laptop RAM (3200MHz)",
+    "category": "part",
+    "price": "₹1,500",
+    "shortSpecs": "SO-DIMM Memory Module | Tested Upgrade",
+    "condition": "Tested Working",
+    "warranty": "30-Day Replacement Warranty",
+    "description": "Boost multitasking performance on your laptop with an additional 8GB DDR4 3200MHz memory module. Free installation check available at our store.",
+    "images": [
+      "https://placehold.co/800x550/111111/FFFFFF?text=8GB+DDR4+Laptop+RAM",
+      "https://placehold.co/800x550/222222/FFFFFF?text=SO-DIMM+Close+Up"
+    ],
+    "details": {
+      "Capacity": "8GB",
+      "Type": "DDR4 SO-DIMM (Laptop)",
+      "Speed": "3200MHz (Backward compatible with 2666/2400MHz)"
+    }
+  }
+]
