@@ -225,8 +225,7 @@
   </main>
 
   <script>
-    // Replace with your deployed Google Apps Script Web App URL
-    const API_URL = "https://script.google.com/macros/s/https://script.google.com/macros/s/AKfycbw1relG7HeQwZ9bXU2n8fZbcAbIu68PdPiuWiZfKiHPPr0pnGiEMknBXPurHDqlVllS/exec";
+    const API_URL = "https://script.google.com/macros/s/AKfycbw1relG7HeQwZ9bXU2n8fZbcAbIu68PdPiuWiZfKiHPPr0pnGiEMknBXPurHDqlVllS/exec";
 
     const form = document.getElementById("admin-form");
     const submitBtn = document.getElementById("submit-btn");
@@ -276,21 +275,18 @@
       };
 
       try {
-        const res = await fetch(API_URL, {
+        await fetch(API_URL, {
           method: "POST",
+          mode: "no-cors",
+          headers: { "Content-Type": "text/plain;charset=utf-8" },
           body: JSON.stringify(payload)
         });
-        const result = await res.json();
 
-        if (result.status === "success") {
-          showStatus("Product added! It is now live on the website.", "success");
-          form.reset();
-        } else {
-          showStatus(result.message || "Could not save product. Check your PIN.", "error");
-        }
+        showStatus("Submitted! Check your Google Sheet and refresh index.html.", "success");
+        form.reset();
       } catch (err) {
         console.error(err);
-        showStatus("Network error. Make sure your Apps Script URL is correct and deployed with 'Anyone' access.", "error");
+        showStatus("Network error. Check your Apps Script URL and deployment settings.", "error");
       } finally {
         submitBtn.disabled = false;
         submitBtn.textContent = "Add Product to Website";
