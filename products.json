@@ -1,44 +1,110 @@
 [
   {
-    "id": 1,
-    "name": "Dell Latitude 5410 (Refurbished)",
-    "category": "laptop",
-    "specs": "Intel Core i5 10th Gen | 8GB RAM | 256GB NVMe SSD | 14\" HD | Windows 11 | SEB Ready",
-    "price": "₹22,500"
+    "id": "lenovo-thinkpad-t14",
+    "isLatest": true,
+    "name": "Lenovo ThinkPad T14 Gen 2",
+    "brand": "Lenovo",
+    "category": "Refurbished Laptop",
+    "price": 32500,
+    "originalPrice": 68000,
+    "condition": "A+ Grade (Like New)",
+    "shortSpec": "Intel Core i5 11th Gen • 16GB RAM • 512GB SSD",
+    "description": "Business-class durability with a crisp Full HD display, backlit keyboard, and excellent battery backup. Tested and certified by Neha Computers with a 6-month store warranty.",
+    "images": [
+      "https://placehold.co/800x600/f5f5f5/111111?text=ThinkPad+T14+-+Front",
+      "https://placehold.co/800x600/eeeeee/111111?text=ThinkPad+T14+-+Keyboard",
+      "https://placehold.co/800x600/e5e5e5/111111?text=ThinkPad+T14+-+Ports",
+      "https://placehold.co/800x600/fafafa/111111?text=ThinkPad+T14+-+Side"
+    ],
+    "specs": {
+      "Processor": "Intel Core i5-1135G7 (11th Gen)",
+      "RAM": "16 GB DDR4",
+      "Storage": "512 GB NVMe SSD",
+      "Display": "14.0\" Full HD (1920x1080) IPS Anti-Glare",
+      "Graphics": "Intel Iris Xe Graphics",
+      "Battery": "Up to 6 Hours Backup",
+      "OS": "Windows 11 Pro (Activated)",
+      "Warranty": "6 Months Neha Computers Warranty"
+    }
   },
   {
-    "id": 2,
-    "name": "Lenovo ThinkPad T14 (Refurbished)",
-    "category": "laptop",
-    "specs": "Intel Core i5 10th Gen | 16GB RAM | 512GB NVMe SSD | 14\" FHD | Windows 11 Pro",
-    "price": "₹26,000"
+    "id": "dell-latitude-5420",
+    "isLatest": true,
+    "name": "Dell Latitude 5420",
+    "brand": "Dell",
+    "category": "Refurbished Laptop",
+    "price": 29999,
+    "originalPrice": 62000,
+    "condition": "A+ Grade",
+    "shortSpec": "Intel Core i5 11th Gen • 16GB RAM • 256GB SSD",
+    "description": "Reliable, sleek office and coding laptop with Thunderbolt 4 ports and fast SSD boot times. Ideal for students and professionals in Mysuru.",
+    "images": [
+      "https://placehold.co/800x600/f5f5f5/111111?text=Dell+Latitude+5420+-+Front",
+      "https://placehold.co/800x600/eeeeee/111111?text=Dell+Latitude+5420+-+Side",
+      "https://placehold.co/800x600/e5e5e5/111111?text=Dell+Latitude+5420+-+Open"
+    ],
+    "specs": {
+      "Processor": "Intel Core i5-1145G7 (11th Gen)",
+      "RAM": "16 GB DDR4",
+      "Storage": "256 GB NVMe SSD",
+      "Display": "14.0\" Full HD Anti-Glare",
+      "Graphics": "Intel Iris Xe Graphics",
+      "Battery": "Up to 5 Hours Backup",
+      "OS": "Windows 11 Pro",
+      "Warranty": "6 Months Neha Computers Warranty"
+    }
   },
   {
-    "id": 3,
-    "name": "HP EliteBook 840 G7 (Refurbished)",
-    "category": "laptop",
-    "specs": "Intel Core i5 10th Gen | 8GB RAM | 256GB SSD | Ultra-Slim | Backlit Keyboard",
-    "price": "₹24,000"
+    "id": "hp-elitebook-840-g7",
+    "isLatest": false,
+    "name": "HP EliteBook 840 G7",
+    "brand": "HP",
+    "category": "Refurbished Laptop",
+    "price": 28500,
+    "originalPrice": 58000,
+    "condition": "A Grade",
+    "shortSpec": "Intel Core i5 10th Gen • 8GB RAM • 512GB SSD",
+    "description": "Premium aluminum-body laptop with Bang & Olufsen audio, slim bezels, and lightweight design for everyday portability.",
+    "images": [
+      "https://placehold.co/800x600/f5f5f5/111111?text=HP+EliteBook+840+-+Front",
+      "https://placehold.co/800x600/eeeeee/111111?text=HP+EliteBook+840+-+Top"
+    ],
+    "specs": {
+      "Processor": "Intel Core i5-10210U (10th Gen)",
+      "RAM": "8 GB DDR4 (Upgradeable)",
+      "Storage": "512 GB NVMe SSD",
+      "Display": "14.0\" Full HD IPS",
+      "Graphics": "Intel UHD Graphics",
+      "Battery": "Up to 5 Hours Backup",
+      "OS": "Windows 11 Pro",
+      "Warranty": "6 Months Neha Computers Warranty"
+    }
   },
   {
-    "id": 4,
-    "name": "Dell OptiPlex Desktop CPU",
-    "category": "desktop",
-    "specs": "Intel Core i5 8th Gen | 8GB RAM | 256GB SSD + 500GB HDD | Ideal for Office & Billing",
-    "price": "₹14,500"
-  },
-  {
-    "id": 5,
-    "name": "ADATA SU650 240GB SATA SSD",
-    "category": "part",
-    "specs": "3D NAND SATA 2.5\" Internal SSD | Fast Boot Upgrade for Old Laptops & PCs",
-    "price": "₹1,650"
-  },
-  {
-    "id": 6,
-    "name": "8GB DDR4 Laptop RAM (3200MHz)",
-    "category": "part",
-    "specs": "SO-DIMM Memory Module | Tested Upgrade for Smooth Multitasking",
-    "price": "₹1,500"
+    "id": "apple-macbook-pro-2019",
+    "isLatest": true,
+    "name": "Apple MacBook Pro 13\" (2019)",
+    "brand": "Apple",
+    "category": "Used Laptop",
+    "price": 42000,
+    "originalPrice": 115000,
+    "condition": "A+ Grade",
+    "shortSpec": "Intel Core i5 • 8GB RAM • 256GB SSD • Retina",
+    "description": "Stunning Retina display with Touch Bar and crisp stereo speakers. Thoroughly checked with original charger included.",
+    "images": [
+      "https://placehold.co/800x600/f5f5f5/111111?text=MacBook+Pro+13+-+Front",
+      "https://placehold.co/800x600/eeeeee/111111?text=MacBook+Pro+13+-+TouchBar",
+      "https://placehold.co/800x600/e5e5e5/111111?text=MacBook+Pro+13+-+Side"
+    ],
+    "specs": {
+      "Processor": "Intel Core i5 Quad-Core",
+      "RAM": "8 GB LPDDR3",
+      "Storage": "256 GB Apple SSD",
+      "Display": "13.3\" Retina Display (2560x1600)",
+      "Graphics": "Intel Iris Plus Graphics 645",
+      "Battery": "Low Cycle Count",
+      "OS": "macOS Sonoma",
+      "Warranty": "3 Months Neha Computers Warranty"
+    }
   }
 ]
