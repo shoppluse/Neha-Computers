@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Panel | N.A.S. Neha Computers</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .admin-wrap {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    .admin-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 32px;
+      box-shadow: var(--shadow-sm);
+    }
+    .admin-card h1 {
+      font-size: 1.65rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 6px;
+    }
+    .admin-sub {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-bottom: 24px;
+    }
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 16px;
+    }
+    .form-group.full {
+      grid-column: 1 / -1;
+    }
+    .form-group label {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--black);
+    }
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 11px 14px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      font-family: inherit;
+      font-size: 0.92rem;
+      color: var(--text);
+      background: var(--surface-alt);
+      transition: border-color var(--transition), background var(--transition);
+    }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: var(--black);
+      background: var(--white);
+    }
+    .checkbox-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-bottom: 20px;
+      cursor: pointer;
+    }
+    .checkbox-row input {
+      width: 18px;
+      height: 18px;
+      accent-color: var(--black);
+    }
+    .status-msg {
+      margin-top: 16px;
+      padding: 12px 14px;
+      border-radius: var(--radius-sm);
+      font-size: 0.88rem;
+      font-weight: 600;
+      display: none;
+    }
+    .status-msg.success {
+      display: block;
+      background: #F0F0F0;
+      border: 1px solid var(--black);
+      color: var(--black);
+    }
+    .status-msg.error {
+      display: block;
+      background: #FEF2F2;
+      border: 1px solid #DC2626;
+      color: #991B1B;
+    }
+    .hint {
+      font-size: 0.76rem;
+      color: var(--muted);
+    }
+    @media (max-width: 640px) {
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+      .admin-card {
+        padding: 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <div class="brand-name">N.A.S. NEHA COMPUTERS</div>
+        <div class="brand-sub">Admin Panel — Inventory Update</div>
+      </a>
+      <div class="nav-actions">
+        <a href="index.html" class="btn btn-outline">View Live Site</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="section section-alt">
+    <div class="container admin-wrap">
+      <div class="admin-card">
+        <h1>Add New Product</h1>
+        <p class="admin-sub">Fill in the details below. Once submitted, it saves to Google Sheets and goes live on the website immediately.</p>
+
+        <form id="admin-form">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="pin">Admin PIN *</label>
+              <input type="password" id="pin" placeholder="Enter 4-digit PIN" required />
+            </div>
+
+            <div class="form-group">
+              <label for="category">Category *</label>
+              <select id="category" required>
+                <option value="laptop">Laptop</option>
+                <option value="desktop">Desktop</option>
+                <option value="part">Spares &amp; Upgrades</option>
+              </select>
+            </div>
+
+            <div class="form-group full">
+              <label for="name">Product Name *</label>
+              <input type="text" id="name" placeholder="e.g., Dell Latitude 5410 (Refurbished)" required />
+            </div>
+
+            <div class="form-group">
+              <label for="price">Price *</label>
+              <input type="text" id="price" placeholder="e.g., ₹22,500" required />
+            </div>
+
+            <div class="form-group">
+              <label for="condition">Condition</label>
+              <input type="text" id="condition" placeholder="Grade A Refurbished" value="Grade A Refurbished" />
+            </div>
+
+            <div class="form-group full">
+              <label for="shortSpecs">Short Specs (shown on card) *</label>
+              <input type="text" id="shortSpecs" placeholder="Intel Core i5 10th Gen | 8GB RAM | 256GB SSD | 14&quot; HD" required />
+            </div>
+
+            <div class="form-group full">
+              <label for="warranty">Warranty</label>
+              <input type="text" id="warranty" placeholder="30-Day Store Testing Warranty" value="30-Day Store Testing Warranty" />
+            </div>
+
+            <div class="form-group full">
+              <label for="description">Full Description</label>
+              <textarea id="description" rows="3" placeholder="Brief overview about the laptop condition, battery backup, and ideal use..."></textarea>
+            </div>
+
+            <div class="form-group full">
+              <label for="images">Image URLs (Cloudinary or direct links)</label>
+              <textarea id="images" rows="2" placeholder="Paste one or more image links separated by a comma ( , )"></textarea>
+              <span class="hint">Example: https://res.cloudinary.com/.../front.jpg, https://res.cloudinary.com/.../side.jpg</span>
+            </div>
+
+            <div class="form-group">
+              <label for="specProcessor">Processor</label>
+              <input type="text" id="specProcessor" placeholder="e.g., Core i5-10210U" />
+            </div>
+
+            <div class="form-group">
+              <label for="specRam">RAM</label>
+              <input type="text" id="specRam" placeholder="e.g., 8GB DDR4" />
+            </div>
+
+            <div class="form-group">
+              <label for="specStorage">Storage</label>
+              <input type="text" id="specStorage" placeholder="e.g., 256GB NVMe SSD" />
+            </div>
+
+            <div class="form-group">
+              <label for="specBattery">Battery Backup</label>
+              <input type="text" id="specBattery" placeholder="e.g., 3–4 Hours (Tested)" />
+            </div>
+          </div>
+
+          <label class="checkbox-row">
+            <input type="checkbox" id="latest" />
+            <span>Highlight this as the <strong>New Arrival</strong> in the top black ad bar</span>
+          </label>
+
+          <button type="submit" id="submit-btn" class="btn btn-primary" style="width: 100%;">
+            Add Product to Website
+          </button>
+
+          <div id="status-msg" class="status-msg"></div>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    // Replace with your deployed Google Apps Script Web App URL
+    const API_URL = "https://script.google.com/macros/s/YOUR_DEPLOY_ID_HERE/exec";
+
+    const form = document.getElementById("admin-form");
+    const submitBtn = document.getElementById("submit-btn");
+    const statusMsg = document.getElementById("status-msg");
+
+    function showStatus(text, type) {
+      statusMsg.textContent = text;
+      statusMsg.className = "status-msg " + type;
+    }
+
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      submitBtn.disabled = true;
+      submitBtn.textContent = "Saving to Google Sheets...";
+      statusMsg.style.display = "none";
+
+      const rawImages = document.getElementById("images").value;
+      const images = rawImages
+        .split(",")
+        .map((url) => url.trim())
+        .filter(Boolean);
+
+      const details = {};
+      const processor = document.getElementById("specProcessor").value.trim();
+      const ram = document.getElementById("specRam").value.trim();
+      const storage = document.getElementById("specStorage").value.trim();
+      const battery = document.getElementById("specBattery").value.trim();
+
+      if (processor) details["Processor"] = processor;
+      if (ram) details["RAM"] = ram;
+      if (storage) details["Storage"] = storage;
+      if (battery) details["Battery Backup"] = battery;
+
+      const payload = {
+        pin: document.getElementById("pin").value.trim(),
+        id: "item-" + Date.now(),
+        latest: document.getElementById("latest").checked,
+        name: document.getElementById("name").value.trim(),
+        category: document.getElementById("category").value,
+        price: document.getElementById("price").value.trim(),
+        shortSpecs: document.getElementById("shortSpecs").value.trim(),
+        condition: document.getElementById("condition").value.trim(),
+        warranty: document.getElementById("warranty").value.trim(),
+        description: document.getElementById("description").value.trim(),
+        images: images,
+        details: details
+      };
+
+      try {
+        const res = await fetch(API_URL, {
+          method: "POST",
+          body: JSON.stringify(payload)
+        });
+        const result = await res.json();
+
+        if (result.status === "success") {
+          showStatus("Product added! It is now live on the website.", "success");
+          form.reset();
+        } else {
+          showStatus(result.message || "Could not save product. Check your PIN.", "error");
+        }
+      } catch (err) {
+        console.error(err);
+        showStatus("Network error. Make sure your Apps Script URL is correct and deployed with 'Anyone' access.", "error");
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = "Add Product to Website";
+      }
+    });
+  </script>
+</body>
+</html>
