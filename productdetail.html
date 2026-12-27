@@ -3,32 +3,44 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Product Details | Neha Computers</title>
+  <title>Product Details | N.A.S. Neha Computers</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-
-  <!-- Top Ad Bar -->
-  <div id="latest-ad-bar" class="ad-bar">
-    <span class="ad-badge">NEW</span>
-    <span id="ad-bar-text">Loading latest arrival...</span>
-    <a id="ad-bar-link" href="index.html#products">View Details →</a>
+  <!-- Opening Ad Bar (Latest Product) -->
+  <div id="ad-bar" class="ad-bar">
+    <div class="container ad-bar-inner">
+      <span id="ad-bar-text">Loading latest arrival...</span>
+      <a id="ad-bar-link" href="index.html#inventory" class="ad-bar-link">View Details &rarr;</a>
+    </div>
   </div>
 
-  <!-- Navigation Header -->
+  <!-- Navigation -->
   <header class="navbar">
     <div class="container nav-inner">
-      <a href="index.html" class="brand">NEHA <span>COMPUTERS</span></a>
+      <a href="index.html" class="brand">
+        <div class="brand-name">N.A.S. NEHA COMPUTERS</div>
+        <div class="brand-sub">ನೇಹಾ ಕಂಪ್ಯೂಟರ್ಸ್ — Sales &amp; Services</div>
+      </a>
       <nav class="nav-links">
-        <a href="index.html">← Back to All Laptops</a>
+        <a href="index.html">Home</a>
+        <a href="index.html#services">Services</a>
+        <a href="index.html#inventory">Products</a>
+        <a href="index.html#contact">Contact</a>
       </nav>
+      <div class="nav-actions">
+        <a href="index.html#inventory" class="btn btn-outline">&larr; Back to Stock</a>
+        <a href="tel:+919900564114" class="btn btn-primary">Call: 99005 64114</a>
+      </div>
     </div>
   </header>
 
-  <!-- Product Detail Container -->
+  <!-- Product Detail Content -->
   <main class="section">
     <div class="container">
-      <div id="detail-container" class="detail-layout">
+      <a href="index.html#inventory" class="back-link">&larr; Back to All Products</a>
+      <div id="product-detail-container" class="detail-layout">
+        <!-- Populated dynamically by script.js -->
         <p>Loading product details...</p>
       </div>
     </div>
@@ -36,8 +48,30 @@
 
   <!-- Footer -->
   <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>N.A.S. Neha Computers</h3>
+        <p>Contact Person: Nusrath</p>
+        <p>#3, Behind V.V. Market, Navagraha Temple Road,<br>Agrahara, K.R. Mohalla, Mysuru – 570004, Karnataka</p>
+        <p><strong>GST No:</strong> 29BAQPP8210C1ZJ</p>
+      </div>
+      <div>
+        <h3>Direct Contact</h3>
+        <p>Mobile: <a href="tel:+919900564114">+91 99005 64114</a></p>
+        <p>Shop: <a href="tel:+916366804114">+91 63668 04114</a></p>
+        <p>Landline: <a href="tel:08213565582">0821-3565582</a></p>
+      </div>
+      <div>
+        <h3>Store Hours</h3>
+        <p>10:30 AM – 8:00 PM</p>
+        <p>Friday Closed: 1:00 PM – 2:00 PM</p>
+        <p>Sunday: Holiday</p>
+      </div>
+    </div>
     <div class="footer-bottom">
-      <p>&copy; 2026 Neha Computers, Mysuru. All rights reserved.</p>
+      <div class="container">
+        &copy; <span id="year"></span> N.A.S. Neha Computers, Mysuru. All rights reserved.
+      </div>
     </div>
   </footer>
 
