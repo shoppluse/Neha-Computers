@@ -1,4 +1,5 @@
 const WHATSAPP_NUMBER = "919900564114";
+const API_URL = "https://script.google.com/macros/s/AKfycbw1relG7HeQwZ9bXU2n8fZbcAbIu68PdPiuWiZfKiHPPr0pnGiEMknBXPurHDqlVllS/exec";
 let allProducts = [];
 
 async function init() {
@@ -6,8 +7,8 @@ async function init() {
   if (yearEl) yearEl.textContent = new Date().getFullYear();
 
   try {
-    const response = await fetch("products.json");
-    if (!response.ok) throw new Error("Failed to load products.json");
+    const response = await fetch(API_URL);
+    if (!response.ok) throw new Error("Failed to load products from Google Sheets");
     allProducts = await response.json();
 
     renderAdBar(allProducts);
